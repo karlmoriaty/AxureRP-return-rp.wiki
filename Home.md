@@ -12,6 +12,16 @@ Axure RP 9 / RP 11 — not another prototype screenshot.
 This wiki holds the hands-on guides. The [README](https://github.com/karlmoriaty/AxureRP-return-rp#readme)
 is the source of truth for the full feature list.
 
+| Page | Contents |
+|---|---|
+| [Installation](Installation) | Requirements, source and archive installs, blank templates |
+| [Workflow](Workflow) | The four-step pipeline and what each artifact proves |
+| [MCP tools](MCP-Tools) | Client config, generation, sync, image tracing, GUI roundtrip |
+| [RP/1 reference](RP1-Reference) | Header, pages, layout primitives, runtime values, data |
+| [Verification](Verification) | Structure, browser and native roundtrip layers |
+| [Troubleshooting](Troubleshooting) | Paste, save, preview and MCP failures |
+| [Version parity](Version-Parity) | RP 9 / RP 11 capability matrix and registered gaps |
+
 ## Requirements
 
 | Dependency | Version | Purpose |
