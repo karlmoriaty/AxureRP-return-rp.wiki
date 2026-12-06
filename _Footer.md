@@ -1,1 +1,1 @@
-return_rp · MIT · Axure RP 9 / RP 11 · [Releases](https://github.com/karlmoriaty/AxureRP-return-rp/releases) · Unaffiliated with Axure
+return_rp 1.4.5 · MIT · Axure RP 9 / RP 11 · [Documentation](https://karlmoriaty.github.io/AxureRP-return-rp/) · [Releases](https://github.com/karlmoriaty/AxureRP-return-rp/releases) · Unaffiliated with Axure
